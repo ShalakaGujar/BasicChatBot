@@ -1,0 +1,30 @@
+21:34:30 Microsoft.Shutdown.TabStripModel.CloseTabs
+21:34:30 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+21:34:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+21:34:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+21:34:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+21:34:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+21:34:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+21:34:30 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+21:34:30 Tab5 RenderProcessGone
+21:34:30 Microsoft.UnloadController.ClearUnloadState
+21:34:30 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+21:34:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+21:34:30 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+21:34:30 Microsoft.UnloadController.ClearUnloadState
+21:34:30 Browser5 Close Tab5 at 0
+21:34:30 Tab5 WebContentsDestroyed
+21:34:30 Microsoft.UnloadController.TabStripEmpty
+21:34:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+21:34:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+21:34:30 Microsoft.Shutdown.OnWindowClosing
+21:34:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+21:34:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+21:34:30 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+21:34:30 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+21:34:30 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+21:34:30 Widget Closed: BrowserWidget
+21:34:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+21:34:30 Microsoft.Shutdown.OnWindowClosing
+21:34:30 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+21:34:30 Microsoft.Last_Browser_Removed

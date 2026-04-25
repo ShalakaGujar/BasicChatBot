@@ -1,0 +1,5 @@
+package com.wa.bot.sim.common;
+
+public class WAResponse {
+
+}

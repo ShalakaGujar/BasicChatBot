@@ -1,0 +1,5 @@
+package com.wa.bot.sim.controller;
+
+public class WebHookController {
+
+}

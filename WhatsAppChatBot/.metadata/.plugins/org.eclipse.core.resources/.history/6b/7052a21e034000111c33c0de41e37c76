@@ -1,0 +1,9 @@
+package com.wa.bot.sim.controller;
+
+import lombok.Data;
+
+@Data
+public class WebHookController {
+	private String sender;
+    private String message;
+}

@@ -1,0 +1,5 @@
+package com.wa.bot.sim.service;
+
+public class ChatBotService {
+
+}

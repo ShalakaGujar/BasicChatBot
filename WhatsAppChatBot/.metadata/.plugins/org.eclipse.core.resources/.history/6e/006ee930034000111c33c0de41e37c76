@@ -1,0 +1,9 @@
+package com.wa.bot.sim.controller;
+
+import org.springframework.web.bind.annotation.RestController;
+
+
+@RestController
+public class WebHookController {
+	
+}
