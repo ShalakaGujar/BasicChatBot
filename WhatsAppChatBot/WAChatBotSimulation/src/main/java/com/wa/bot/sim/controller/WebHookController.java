@@ -14,9 +14,10 @@ import com.wa.bot.sim.service.ChatBotService;
 @RestController
 @RequestMapping("/webhook")
 public class WebHookController {
-	
+		
 	private final ChatBotService service;
 	
+	// Dependency Injection - constructor dependency
 	public WebHookController(ChatBotService service)
 	{
 		this.service = service;
@@ -25,7 +26,7 @@ public class WebHookController {
 	@PostMapping("/msg")
 	public ResponseEntity<WAResponse> handleWAMessage(@RequestBody WARequest req)
 	{
-		System.out.println(req);
+		// service class method call
 		WAResponse res =  service.handleWAMessage(req);
 		return ResponseEntity.ok(res);
 	}

@@ -14,6 +14,7 @@ public class ChatBotService {
 	
 	public WAResponse handleWAMessage(WARequest req)
 	{
+		// Log incoming message
 		log.info("Incoming WhatsApp message from " + req.getSender()+ "\t"+ req.getMessage());
 		
 		String incomingMsg = "";
